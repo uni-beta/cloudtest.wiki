@@ -1,0 +1,1 @@
+![](https://github.com/uni-beta/cloudtest/blob/master/logo.png)
